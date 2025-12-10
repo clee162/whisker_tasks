@@ -1,0 +1,55 @@
+# Archive folders
+archive/
+**/archive/
+
+# Configuration file (user-specific settings)
+config.json
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+
+# Arduino build artifacts
+*.hex
+*.elf
+*.eep
+*.lss
+*.map
+*.sym
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Data files (optional - uncomment if you want to exclude data)
+# *.txt
+# *_data/
+

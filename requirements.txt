@@ -1,0 +1,9 @@
+# Python dependencies for Behavioral Control System
+# Install with: pip install -r requirements.txt
+
+# Serial communication with Arduino
+pyserial>=3.5
+
+# Note: Arduino CLI must be installed separately
+# Download from: https://arduino.github.io/arduino-cli/latest/installation/
+

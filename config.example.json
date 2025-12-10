@@ -1,0 +1,25 @@
+{
+  "arduino": {
+    "port": "COM17",
+    "fqbn": "arduino:avr:uno",
+    "current_sketch": "pavlovian_texture",
+    "sketches": {
+      "pavlovian_texture": "Arduino/PavlovianTexture/PavlovianTexture.ino",
+      "gonogo_texture": "Arduino/GoNoGo_Texture/GoNoGo_Texture.ino",
+      "graded_pavlovian": "Arduino/GradedPavlovian/GradedPavlovian.ino",
+      "reward_habituation": "Arduino/reward_habituation/reward_habituation.ino",
+      "initialize_and_end": "Arduino/initialize_and_end/initialize_and_end.ino"
+    }
+  },
+  "paths": {
+    "data_save_folder": "C:/my_files/behaviour_data",
+    "temp_compilation_folder": "C:/my_files/temp/arduino_comp"
+  },
+  "notes": {
+    "port": "Use 'COM#' on Windows, '/dev/ttyUSB#' or '/dev/ttyACM#' on Linux, '/dev/tty.usbserial-#' on Mac",
+    "current_sketch": "Choose which sketch to run: 'pavlovian_texture', 'gonogo_texture', 'graded_pavlovian', or 'reward_habituation'",
+    "data_save_folder": "Directory where mouse behavioral data will be saved",
+    "temp_compilation_folder": "Temporary directory for Arduino sketch compilation"
+  }
+}
+
