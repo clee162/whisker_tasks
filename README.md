@@ -307,7 +307,7 @@ If you use this software in your research, please cite it using the following:
   author = {Lee, Candice and Liu, Ziyue},
   title = {Whisker Tasks: Real-Time Behavioral Control System for Rodent Neuroscience},
   year = {2025},
-  url = {https://github.com/clee162/whisker_tasks},
+  url = {https://github.com/clneuro/whisker_tasks},
   version = {1.0.0}
 }
 ```
